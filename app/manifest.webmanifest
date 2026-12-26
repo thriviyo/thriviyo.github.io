@@ -1,0 +1,10 @@
+{
+  "name": "Thriviyo", "short_name": "Thriviyo", "id": "/app/", "start_url": "./", "scope": "./", "display": "standalone",
+  "description": "Split, save and see your money, with friends",
+  "background_color": "#F8F5EE", "theme_color": "#F8F5EE",
+  "icons": [
+    { "src": "../icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "../icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "shortcuts": [{ "name": "Split a bill", "url": "./?go=bill" }, { "name": "Add a spend", "url": "./?go=spend" }]
+}
